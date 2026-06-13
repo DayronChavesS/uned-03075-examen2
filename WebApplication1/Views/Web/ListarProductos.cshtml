@@ -1,0 +1,39 @@
+﻿@model IEnumerable<PIZZAGRILL_WEB.Models.Producto>
+
+@{
+    ViewData["Title"] = "ListarProductos";
+}
+
+<h1>ListarProductos</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.ID)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Descripcion)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Imagen)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ID)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Descripcion)
+            </td>
+            <td>
+                <img src="@Html.DisplayFor(modelItem => item.Imagen)">
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

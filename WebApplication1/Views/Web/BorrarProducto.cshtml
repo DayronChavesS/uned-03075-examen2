@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Borrar Producto";
+}
+
+<h1>Borrar Producto</h1>
+
+@using (Html.BeginForm("BorrarProducto", "Web", FormMethod.Post))
+{
+    <b>Ingrese el ID del producto que desea borrar: </b> @Html.TextBox("ID")
+    <input type="submit" name="submit" value="Buscar"/>
+    <br><p style="color: red;"> @Html.Label("", Convert.ToString((string)ViewBag.Message)) </p>
+}

@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Borrar Producto";
+}
+
+<h1>Leer Producto</h1>
+
+@using (Html.BeginForm("BuscarLeerProducto", "Web", FormMethod.Post))
+{
+    <b>Ingrese el ID del producto que desea leer: </b> @Html.TextBox("ID")
+    <input type="submit" name="submit" value="Buscar" />
+    <br><p style="color: red;"> @Html.Label("", Convert.ToString((string)ViewBag.Message)) </p>
+}
